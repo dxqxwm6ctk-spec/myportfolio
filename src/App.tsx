@@ -139,6 +139,9 @@ function LangEditor({
           ["finance", "مشروع 2 — Finance Dashboard"],
           ["cloudToys", "مشروع 3 — Cloud Toys"],
           ["blockSiege", "مشروع 4 — Block Siege"],
+          ["grammarApp", "مشروع 5 — قواعد اللغة العربية (أول مشروع)"],
+          ["qrApp", "مشروع 6 — مولّد QR (ثاني مشروع)"],
+          ["gazGo", "مشروع 7 — GasGo (منصة توصيل)"],
         ] as const
       ).map(([key, title]) => {
         const proj = langContent.projects[key];
@@ -304,6 +307,9 @@ function AdminEditor() {
             <Field label="صورة ChallengeApp" value={draft.images.projectMobile} onChange={(v) => update(["images", "projectMobile"], v)} />
             <Field label="صورة Finance Dashboard" value={draft.images.projectFinance} onChange={(v) => update(["images", "projectFinance"], v)} />
             <Field label="أيقونة Block Siege" value={draft.images.blockSiegeIcon} onChange={(v) => update(["images", "blockSiegeIcon"], v)} />
+            <Field label="أيقونة قواعد اللغة العربية" value={draft.images.grammarAppIcon} onChange={(v) => update(["images", "grammarAppIcon"], v)} />
+            <Field label="أيقونة مولّد QR" value={draft.images.qrAppIcon} onChange={(v) => update(["images", "qrAppIcon"], v)} />
+            <Field label="أيقونة GasGo" value={draft.images.gazGoIcon} onChange={(v) => update(["images", "gazGoIcon"], v)} />
           </Section>
           <p className="text-xs text-neutral-500">
             اتركي أي حقل صورة فاضي إذا ما بدك تغيّري الصورة الحالية — الحفظ ما رح يمسحها.

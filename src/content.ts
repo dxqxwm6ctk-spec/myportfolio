@@ -44,6 +44,9 @@ export interface LangContent {
     finance: ProjectContent;
     cloudToys: ProjectContent;
     blockSiege: ProjectContent;
+    grammarApp: ProjectContent;
+    qrApp: ProjectContent;
+    gazGo: ProjectContent;
   };
   contact: {
     title1: string;
@@ -72,6 +75,9 @@ export interface SiteContent {
     projectMobile: string;
     projectFinance: string;
     blockSiegeIcon: string;
+    grammarAppIcon: string;
+    qrAppIcon: string;
+    gazGoIcon: string;
   };
   links: {
     challengeAppGithub: string;
@@ -128,7 +134,7 @@ export const defaultContent: SiteContent = {
     projects: {
       challengeApp: {
         badge: "Featured Project",
-        counter: "01 / 03",
+        counter: "01 / 06",
         title: "ChallengeApp",
         desc: "A mobile social competition platform where users create, share, and compete with short-form content. Built with a creator-first UX, smooth dark-mode interface, and real-time leaderboard flows.",
         bullets: [
@@ -150,7 +156,7 @@ export const defaultContent: SiteContent = {
       },
       cloudToys: {
         badge: "E-commerce",
-        counter: "02 / 03",
+        counter: "02 / 06",
         title: "Cloud Toys",
         desc: "An online toy store serving customers in Jordan, built with a clean storefront experience for browsing products and placing orders.",
         bullets: [],
@@ -159,7 +165,7 @@ export const defaultContent: SiteContent = {
       },
       blockSiege: {
         badge: "Published Game",
-        counter: "03 / 03",
+        counter: "03 / 06",
         title: "Block Siege",
         desc: "A strategic block-defense mobile game published on Google Play. Players build, defend, and siege block-based towers with a tactile visual style and arcade pacing.",
         bullets: [
@@ -169,6 +175,45 @@ export const defaultContent: SiteContent = {
         ],
         tags: ["Unity", "C#", "Mobile Game"],
         ctaLabel: "View on Google Play",
+      },
+      grammarApp: {
+        badge: "First Project",
+        counter: "04 / 06",
+        title: "Arabic Grammar Rules",
+        desc: "An educational Arabic grammar app I built in 2020 with Sketchware — my very first programming project, and the spark that started my whole journey into software.",
+        bullets: [
+          "Full Arabic grammar curriculum organized into clear lessons.",
+          "Built entirely in Sketchware before I knew how to write real code.",
+        ],
+        tags: ["Sketchware", "Android", "2020"],
+        ctaLabel: "",
+      },
+      qrApp: {
+        badge: "Second Project",
+        counter: "05 / 06",
+        title: "QR Code Generator",
+        desc: "A QR code generator app I built in 2022 with Sketchware, after coming back from a break from programming for school — my second project, and the first sign the passion hadn't faded.",
+        bullets: [
+          "Generates QR codes for links, WhatsApp, phone numbers, text, YouTube, Facebook, and more.",
+          "Saves generated codes as images directly to the device.",
+          "Supports Arabic and English.",
+        ],
+        tags: ["Sketchware", "Android", "2022"],
+        ctaLabel: "",
+      },
+      gazGo: {
+        badge: "Delivery Platform",
+        counter: "06 / 06",
+        title: "GasGo — Gas Delivery Platform",
+        desc: "A complete home gas delivery platform built in 2026 together with a friend: a customer app, a driver app, and a two-tier admin dashboard for both the platform owner and every licensed delivery agency.",
+        bullets: [
+          "Customer app: browse cylinder types, pick an address, track delivery live, and pay cash or by card.",
+          "Driver app: live delivery requests, real-time tracking, and cash-on-delivery collection.",
+          "Platform admin dashboard: manages agencies, drivers, cities, revenue, and subscriptions.",
+          "Agency dashboard: gives each licensed franchise its own view of orders, drivers, and wallet.",
+        ],
+        tags: ["Delivery Platform", "Team Project", "2026"],
+        ctaLabel: "",
       },
     },
     contact: {
@@ -228,7 +273,7 @@ export const defaultContent: SiteContent = {
     projects: {
       challengeApp: {
         badge: "مشروع مميز",
-        counter: "01 / 03",
+        counter: "01 / 06",
         title: "ChallengeApp",
         desc: "منصة تحديات اجتماعية للجوال يقوم فيها المستخدمون بإنشاء ومشاركة محتوى قصير والتنافس عليه. مبنية بتجربة تركز على صناع المحتوى، وواجهة داكنة سلسة، ولوحة صدارة فورية.",
         bullets: [
@@ -250,7 +295,7 @@ export const defaultContent: SiteContent = {
       },
       cloudToys: {
         badge: "تجارة إلكترونية",
-        counter: "02 / 03",
+        counter: "02 / 06",
         title: "Cloud Toys",
         desc: "متجر إلكتروني للألعاب يخدم عملاء في الأردن، مبني بتجربة تسوق نظيفة لتصفح المنتجات وإتمام الطلبات.",
         bullets: [],
@@ -259,7 +304,7 @@ export const defaultContent: SiteContent = {
       },
       blockSiege: {
         badge: "لعبة منشورة",
-        counter: "03 / 03",
+        counter: "03 / 06",
         title: "Block Siege",
         desc: "لعبة جوال استراتيجية للدفاع بالمكعبات منشورة على Google Play. يبني اللاعبون الأبراج ويدافعون عنها ويحاصرونها بأسلوب بصري ملموس وإيقاع أركيد.",
         bullets: [
@@ -269,6 +314,45 @@ export const defaultContent: SiteContent = {
         ],
         tags: ["Unity", "C#", "لعبة جوال"],
         ctaLabel: "عرض على Google Play",
+      },
+      grammarApp: {
+        badge: "أول مشروع",
+        counter: "04 / 06",
+        title: "قواعد اللغة العربية",
+        desc: "تطبيق تعليمي لقواعد اللغة العربية بنيته سنة 2020 على منصة Sketchware — أول مشروع برمجي إلي على الإطلاق، وهو اللي فتح شغفي بالبرمجة من الأساس.",
+        bullets: [
+          "منهج كامل لقواعد اللغة العربية مقسّم لدروس واضحة.",
+          "بُني بالكامل على Sketchware قبل ما أتعلم كتابة كود حقيقي.",
+        ],
+        tags: ["Sketchware", "Android", "2020"],
+        ctaLabel: "",
+      },
+      qrApp: {
+        badge: "ثاني مشروع",
+        counter: "05 / 06",
+        title: "مولّد أكواد QR",
+        desc: "تطبيق لإنشاء أكواد QR بنيته سنة 2022 على Sketchware بعد رجوعي للبرمجة من انقطاع لأسباب دراسية — ثاني مشروع إلي، وأول إشارة إنو الشغف ما خمد.",
+        bullets: [
+          "إنشاء أكواد QR للروابط والواتساب والأرقام والنصوص ويوتيوب وفيسبوك وغيرها.",
+          "حفظ الأكواد الناتجة كصور مباشرة على الجهاز.",
+          "يدعم اللغتين العربية والإنجليزية.",
+        ],
+        tags: ["Sketchware", "Android", "2022"],
+        ctaLabel: "",
+      },
+      gazGo: {
+        badge: "منصة توصيل",
+        counter: "06 / 06",
+        title: "GasGo — منصة توصيل الغاز",
+        desc: "منصة متكاملة لتوصيل الغاز المنزلي بنيتها سنة 2026 بالتعاون مع صديقي: تطبيق للعملاء، تطبيق للسائقين، ولوحة تحكم بمستويين — للإدارة العامة وللوكالات المرخصة.",
+        bullets: [
+          "تطبيق العملاء: تصفح أنواع الأسطوانات، اختيار العنوان، تتبع التوصيل لحظيًا، والدفع نقدًا أو بالبطاقة.",
+          "تطبيق السائقين: طلبات توصيل لحظية، تتبع حي، وتحصيل المبلغ نقدًا عند التسليم.",
+          "لوحة تحكم الإدارة العامة: تدير الوكالات والسائقين والمدن والإيرادات والاشتراكات.",
+          "لوحة تحكم خاصة بكل وكالة مرخصة: طلباتها وسائقيها ومحفظتها بشكل مستقل.",
+        ],
+        tags: ["منصة توصيل", "مشروع مشترك", "2026"],
+        ctaLabel: "",
       },
     },
     contact: {
@@ -294,6 +378,9 @@ export const defaultContent: SiteContent = {
     projectMobile: "",
     projectFinance: "",
     blockSiegeIcon: "",
+    grammarAppIcon: "",
+    qrAppIcon: "",
+    gazGoIcon: "",
   },
   links: {
     challengeAppGithub: "https://github.com/dxqxwm6ctk-spec",
