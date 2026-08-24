@@ -47,6 +47,7 @@ export interface LangContent {
     grammarApp: ProjectContent;
     qrApp: ProjectContent;
     gazGo: ProjectContent;
+    unimove: ProjectContent;
   };
   contact: {
     title1: string;
@@ -78,6 +79,11 @@ export interface SiteContent {
     grammarAppIcon: string;
     qrAppIcon: string;
     gazGoIcon: string;
+    gazGoCustomerIcon: string;
+    gazGoAdminPlatform: string;
+    gazGoAdminAgency: string;
+    unimoveApp: string;
+    unimoveLeader: string;
   };
   links: {
     challengeAppGithub: string;
@@ -134,7 +140,7 @@ export const defaultContent: SiteContent = {
     projects: {
       challengeApp: {
         badge: "Featured Project",
-        counter: "01 / 06",
+        counter: "01 / 07",
         title: "ChallengeApp",
         desc: "A mobile social competition platform where users create, share, and compete with short-form content. Built with a creator-first UX, smooth dark-mode interface, and real-time leaderboard flows.",
         bullets: [
@@ -156,7 +162,7 @@ export const defaultContent: SiteContent = {
       },
       cloudToys: {
         badge: "E-commerce",
-        counter: "02 / 06",
+        counter: "02 / 07",
         title: "Cloud Toys",
         desc: "An online toy store serving customers in Jordan, built with a clean storefront experience for browsing products and placing orders.",
         bullets: [],
@@ -165,7 +171,7 @@ export const defaultContent: SiteContent = {
       },
       blockSiege: {
         badge: "Published Game",
-        counter: "03 / 06",
+        counter: "03 / 07",
         title: "Block Siege",
         desc: "A strategic block-defense mobile game published on Google Play. Players build, defend, and siege block-based towers with a tactile visual style and arcade pacing.",
         bullets: [
@@ -178,7 +184,7 @@ export const defaultContent: SiteContent = {
       },
       grammarApp: {
         badge: "First Project",
-        counter: "04 / 06",
+        counter: "04 / 07",
         title: "Arabic Grammar Rules",
         desc: "An educational Arabic grammar app I built in 2020 with Sketchware — my very first programming project, and the spark that started my whole journey into software.",
         bullets: [
@@ -190,7 +196,7 @@ export const defaultContent: SiteContent = {
       },
       qrApp: {
         badge: "Second Project",
-        counter: "05 / 06",
+        counter: "05 / 07",
         title: "QR Code Generator",
         desc: "A QR code generator app I built in 2022 with Sketchware, after coming back from a break from programming for school — my second project, and the first sign the passion hadn't faded.",
         bullets: [
@@ -203,7 +209,7 @@ export const defaultContent: SiteContent = {
       },
       gazGo: {
         badge: "Delivery Platform",
-        counter: "06 / 06",
+        counter: "06 / 07",
         title: "GasGo — Gas Delivery Platform",
         desc: "A complete home gas delivery platform built in 2026 together with a friend: a customer app, a driver app, and a two-tier admin dashboard for both the platform owner and every licensed delivery agency.",
         bullets: [
@@ -213,6 +219,19 @@ export const defaultContent: SiteContent = {
           "Agency dashboard: gives each licensed franchise its own view of orders, drivers, and wallet.",
         ],
         tags: ["Delivery Platform", "Team Project", "2026"],
+        ctaLabel: "",
+      },
+      unimove: {
+        badge: "Campus Transit App",
+        counter: "07 / 07",
+        title: "Unimove",
+        desc: "A ride app for private university students in Jordan, letting students request on-campus shuttle rides and letting fleet leaders dynamically assign buses to loading zones in real time.",
+        bullets: [
+          "Secure sign-in restricted to university Microsoft accounts (Entra ID).",
+          "On-demand ride requests with live transit status tracking.",
+          "Fleet leader dashboard for dynamic bus assignment across campus loading zones.",
+        ],
+        tags: ["Mobile App", "Microsoft Entra", "2026"],
         ctaLabel: "",
       },
     },
@@ -273,7 +292,7 @@ export const defaultContent: SiteContent = {
     projects: {
       challengeApp: {
         badge: "مشروع مميز",
-        counter: "01 / 06",
+        counter: "01 / 07",
         title: "ChallengeApp",
         desc: "منصة تحديات اجتماعية للجوال يقوم فيها المستخدمون بإنشاء ومشاركة محتوى قصير والتنافس عليه. مبنية بتجربة تركز على صناع المحتوى، وواجهة داكنة سلسة، ولوحة صدارة فورية.",
         bullets: [
@@ -295,7 +314,7 @@ export const defaultContent: SiteContent = {
       },
       cloudToys: {
         badge: "تجارة إلكترونية",
-        counter: "02 / 06",
+        counter: "02 / 07",
         title: "Cloud Toys",
         desc: "متجر إلكتروني للألعاب يخدم عملاء في الأردن، مبني بتجربة تسوق نظيفة لتصفح المنتجات وإتمام الطلبات.",
         bullets: [],
@@ -304,7 +323,7 @@ export const defaultContent: SiteContent = {
       },
       blockSiege: {
         badge: "لعبة منشورة",
-        counter: "03 / 06",
+        counter: "03 / 07",
         title: "Block Siege",
         desc: "لعبة جوال استراتيجية للدفاع بالمكعبات منشورة على Google Play. يبني اللاعبون الأبراج ويدافعون عنها ويحاصرونها بأسلوب بصري ملموس وإيقاع أركيد.",
         bullets: [
@@ -317,7 +336,7 @@ export const defaultContent: SiteContent = {
       },
       grammarApp: {
         badge: "أول مشروع",
-        counter: "04 / 06",
+        counter: "04 / 07",
         title: "قواعد اللغة العربية",
         desc: "تطبيق تعليمي لقواعد اللغة العربية بنيته سنة 2020 على منصة Sketchware — أول مشروع برمجي إلي على الإطلاق، وهو اللي فتح شغفي بالبرمجة من الأساس.",
         bullets: [
@@ -329,7 +348,7 @@ export const defaultContent: SiteContent = {
       },
       qrApp: {
         badge: "ثاني مشروع",
-        counter: "05 / 06",
+        counter: "05 / 07",
         title: "مولّد أكواد QR",
         desc: "تطبيق لإنشاء أكواد QR بنيته سنة 2022 على Sketchware بعد رجوعي للبرمجة من انقطاع لأسباب دراسية — ثاني مشروع إلي، وأول إشارة إنو الشغف ما خمد.",
         bullets: [
@@ -342,7 +361,7 @@ export const defaultContent: SiteContent = {
       },
       gazGo: {
         badge: "منصة توصيل",
-        counter: "06 / 06",
+        counter: "06 / 07",
         title: "GasGo — منصة توصيل الغاز",
         desc: "منصة متكاملة لتوصيل الغاز المنزلي بنيتها سنة 2026 بالتعاون مع صديقي: تطبيق للعملاء، تطبيق للسائقين، ولوحة تحكم بمستويين — للإدارة العامة وللوكالات المرخصة.",
         bullets: [
@@ -352,6 +371,19 @@ export const defaultContent: SiteContent = {
           "لوحة تحكم خاصة بكل وكالة مرخصة: طلباتها وسائقيها ومحفظتها بشكل مستقل.",
         ],
         tags: ["منصة توصيل", "مشروع مشترك", "2026"],
+        ctaLabel: "",
+      },
+      unimove: {
+        badge: "تطبيق تنقل جامعي",
+        counter: "07 / 07",
+        title: "Unimove",
+        desc: "تطبيق مواصلات لطلاب الجامعات الخاصة في الأردن، بيمكّن الطلاب من طلب توصيلة داخل الحرم الجامعي، وبيمكّن قادة الأسطول من توزيع الباصات ديناميكيًا على مناطق التحميل لحظيًا.",
+        bullets: [
+          "تسجيل دخول آمن مقتصر على حسابات الجامعة عبر Microsoft (Entra ID).",
+          "طلب مواصلات عند الطلب مع تتبع حالة النقل لحظيًا.",
+          "لوحة تحكم لقادة الأسطول لتوزيع الباصات ديناميكيًا على مناطق الحرم الجامعي.",
+        ],
+        tags: ["تطبيق جوال", "Microsoft Entra", "2026"],
         ctaLabel: "",
       },
     },
@@ -381,6 +413,11 @@ export const defaultContent: SiteContent = {
     grammarAppIcon: "",
     qrAppIcon: "",
     gazGoIcon: "",
+    gazGoCustomerIcon: "",
+    gazGoAdminPlatform: "",
+    gazGoAdminAgency: "",
+    unimoveApp: "",
+    unimoveLeader: "",
   },
   links: {
     challengeAppGithub: "https://github.com/dxqxwm6ctk-spec",

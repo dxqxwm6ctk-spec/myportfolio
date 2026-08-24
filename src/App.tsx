@@ -142,6 +142,7 @@ function LangEditor({
           ["grammarApp", "مشروع 5 — قواعد اللغة العربية (أول مشروع)"],
           ["qrApp", "مشروع 6 — مولّد QR (ثاني مشروع)"],
           ["gazGo", "مشروع 7 — GasGo (منصة توصيل)"],
+          ["unimove", "مشروع 8 — Unimove (تنقل جامعي)"],
         ] as const
       ).map(([key, title]) => {
         const proj = langContent.projects[key];
@@ -309,7 +310,12 @@ function AdminEditor() {
             <Field label="أيقونة Block Siege" value={draft.images.blockSiegeIcon} onChange={(v) => update(["images", "blockSiegeIcon"], v)} />
             <Field label="أيقونة قواعد اللغة العربية" value={draft.images.grammarAppIcon} onChange={(v) => update(["images", "grammarAppIcon"], v)} />
             <Field label="أيقونة مولّد QR" value={draft.images.qrAppIcon} onChange={(v) => update(["images", "qrAppIcon"], v)} />
-            <Field label="أيقونة GasGo" value={draft.images.gazGoIcon} onChange={(v) => update(["images", "gazGoIcon"], v)} />
+            <Field label="أيقونة GasGo (سائق)" value={draft.images.gazGoIcon} onChange={(v) => update(["images", "gazGoIcon"], v)} />
+            <Field label="أيقونة GasGo (عميل)" value={draft.images.gazGoCustomerIcon} onChange={(v) => update(["images", "gazGoCustomerIcon"], v)} />
+            <Field label="لوحة تحكم GasGo (منصة عامة)" value={draft.images.gazGoAdminPlatform} onChange={(v) => update(["images", "gazGoAdminPlatform"], v)} />
+            <Field label="لوحة تحكم GasGo (وكالة مرخصة)" value={draft.images.gazGoAdminAgency} onChange={(v) => update(["images", "gazGoAdminAgency"], v)} />
+            <Field label="صورة تطبيق Unimove" value={draft.images.unimoveApp} onChange={(v) => update(["images", "unimoveApp"], v)} />
+            <Field label="صورة لوحة قائد الأسطول (Unimove)" value={draft.images.unimoveLeader} onChange={(v) => update(["images", "unimoveLeader"], v)} />
           </Section>
           <p className="text-xs text-neutral-500">
             اتركي أي حقل صورة فاضي إذا ما بدك تغيّري الصورة الحالية — الحفظ ما رح يمسحها.
