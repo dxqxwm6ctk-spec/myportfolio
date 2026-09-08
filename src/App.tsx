@@ -321,6 +321,12 @@ function AdminEditor() {
             اتركي أي حقل صورة فاضي إذا ما بدك تغيّري الصورة الحالية — الحفظ ما رح يمسحها.
           </p>
           <Section title="الروابط">
+            <Field label="حساب مطوّر Apple (App Store)" value={draft.links.appleDeveloperProfile} onChange={(v) => update(["links", "appleDeveloperProfile"], v)} />
+            <Field label="حساب مطوّر Google Play (Alhasan Labs)" value={draft.links.googlePlayDeveloperProfile} onChange={(v) => update(["links", "googlePlayDeveloperProfile"], v)} />
+            <Field label="GasGo — تطبيق العملاء (App Store)" value={draft.links.gasGoCustomerAppStore} onChange={(v) => update(["links", "gasGoCustomerAppStore"], v)} />
+            <Field label="GasGo — تطبيق السائقين (App Store)" value={draft.links.gasGoDriverAppStore} onChange={(v) => update(["links", "gasGoDriverAppStore"], v)} />
+            <Field label="GasGo — تطبيق العملاء (Google Play)" value={draft.links.gasGoCustomerGooglePlay} onChange={(v) => update(["links", "gasGoCustomerGooglePlay"], v)} />
+            <Field label="GasGo — تطبيق السائقين (Google Play)" value={draft.links.gasGoDriverGooglePlay} onChange={(v) => update(["links", "gasGoDriverGooglePlay"], v)} />
             <Field label="GitHub — ChallengeApp" value={draft.links.challengeAppGithub} onChange={(v) => update(["links", "challengeAppGithub"], v)} />
             <Field label="Cloud Toys" value={draft.links.cloudToys} onChange={(v) => update(["links", "cloudToys"], v)} />
             <Field label="Google Play — Block Siege" value={draft.links.blockSiegePlayStore} onChange={(v) => update(["links", "blockSiegePlayStore"], v)} />

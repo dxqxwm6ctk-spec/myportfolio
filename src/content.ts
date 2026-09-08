@@ -86,6 +86,12 @@ export interface SiteContent {
     unimoveLeader: string;
   };
   links: {
+    appleDeveloperProfile: string;
+    googlePlayDeveloperProfile: string;
+    gasGoCustomerAppStore: string;
+    gasGoDriverAppStore: string;
+    gasGoCustomerGooglePlay: string;
+    gasGoDriverGooglePlay: string;
     challengeAppGithub: string;
     cloudToys: string;
     blockSiegePlayStore: string;
@@ -110,7 +116,7 @@ export const defaultContent: SiteContent = {
     hero: {
       role: "Software Engineer",
       intro:
-        "Building practical software with clean, modern UI. Software Engineering student from Amman, bridging engineering rigor and thoughtful design.",
+        "I build mobile apps that reach production and the platforms that run behind them: Flutter apps in Arabic and English, APIs with live tracking, and admin dashboards that operate a real business. Based in Amman, publishing on the App Store as Alhasan Farag and on Google Play as Alhasan Labs.",
     },
     journey: {
       title: "The Journey",
@@ -420,7 +426,19 @@ export const defaultContent: SiteContent = {
     unimoveLeader: "",
   },
   links: {
-    challengeAppGithub: "https://github.com/dxqxwm6ctk-spec",
+    appleDeveloperProfile:
+      "https://apps.apple.com/jo/developer/alhasan-farag/id6806400782?l=ar",
+    googlePlayDeveloperProfile:
+      "https://play.google.com/store/apps/developer?id=Alhasan+Labs",
+    gasGoCustomerAppStore:
+      "https://apps.apple.com/jo/app/gasgo-jo/id6806400779?l=ar",
+    gasGoDriverAppStore:
+      "https://apps.apple.com/jo/app/gasgo-driver-jo/id6806401394?l=ar",
+    gasGoCustomerGooglePlay:
+      "https://play.google.com/store/apps/details?id=com.gasgo.customer",
+    gasGoDriverGooglePlay:
+      "https://play.google.com/store/apps/details?id=com.gasgo.driver",
+    challengeAppGithub: "https://github.com/dxqxwm6ctk-spec/Automation_site_",
     cloudToys: "https://cloudtoys.netlify.app",
     blockSiegePlayStore:
       "https://play.google.com/store/apps/details?id=com.onesec.late.onesecondlate",
